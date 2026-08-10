@@ -1,8 +1,8 @@
 import { motion, AnimatePresence } from 'framer-motion'
-import { House, ListChecks, CalendarDays, NotebookText, SlidersHorizontal } from 'lucide-react'
+import { Home as HomeIcon, ListChecks, CalendarDays, NotebookText, SlidersHorizontal } from 'lucide-react'
 
 export const NAV_ITEMS = [
-  { key: 'home', label: 'Home', icon: House },
+  { key: 'home', label: 'Home', icon: HomeIcon },
   { key: 'tasks', label: 'Tasks', icon: ListChecks },
   { key: 'calendar', label: 'Calendar', icon: CalendarDays },
   { key: 'notes', label: 'Notes', icon: NotebookText },
